@@ -1,8 +1,8 @@
 class Airshipper < Formula
   desc "Official launcher for the Veloren voxel RPG"
   homepage "https://veloren.net/download"
-  url "https://github.com/veloren/airshipper/archive/refs/tags/v0.18.0.tar.gz"
-  sha256 "de5ff02521de70dad5c878502f78163be26172ea08a4661cdd60827af0a68341"
+  url "https://github.com/veloren/airshipper/archive/refs/tags/v0.18.1.tar.gz"
+  sha256 "9df6f272bd1e62a063461f72ea8066e78f26b865e5fc64c446eb03538c5ace01"
   license "GPL-3.0-only"
   head "https://github.com/veloren/airshipper.git", branch: "master"
 
