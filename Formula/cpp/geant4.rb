@@ -8,13 +8,13 @@ class Geant4 < Formula
   depends_on "cmake" => [:build, :test]
   depends_on "freetype"
   depends_on "qt"
-  depends_on "xerces-c"
+  # GDML 已去掉 (2026-12-06): xerces-c 这个 dep 不再需要，要恢复请连同 -DGEANT4_USE_GDML=ON 一起加回
 
   def install
     mkdir "geant-build" do
+      # GDML 已去掉，留档: -DGEANT4_USE_GDML=ON (需 xerces-c)
       args = std_cmake_args + %w[
         ../
-        -DGEANT4_USE_GDML=ON
         -DGEANT4_USE_QT=ON
         -DGEANT4_INSTALL_DATA=ON
         -DGEANT4_INSTALL_DATA_TIMEOUT=3000
@@ -23,13 +23,13 @@ class Geant4 < Formula
         -DBUILD_SHARED_LIBS=ON
         -DBUILD_STATIC_LIBS=OFF
         -DGEANT4_USE_VTK=OFF
-        -DGEANT4_INSTALL_DATA=ON
         -DGEANT4_BUILD_MULTITHREADED=ON
         -DGEANT4_BUILD_TLS_MODEL=global-dynamic
       ]
 
       system "cmake", *args
-      system "make", "install"
+      # 显式并行编译，不依赖 MAKEFLAGS
+      system "make", "install", "-j#{ENV.make_jobs}"
     end
   end
 
