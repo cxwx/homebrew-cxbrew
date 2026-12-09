@@ -1,8 +1,8 @@
 class Squawk < Formula
   desc "Linter for Postgres migrations & SQL"
   homepage "https://github.com/sbdchd/squawk"
-  url "https://github.com/sbdchd/squawk/archive/refs/tags/v2.74.0.tar.gz"
-  sha256 "e26d3f3be773acc671973976bfce2baf4f3b85c45bb9590f75e8d6b9de71efbc"
+  url "https://github.com/sbdchd/squawk/archive/refs/tags/v2.75.0.tar.gz"
+  sha256 "67174f47ee35e79d56ec09b51e8f01543cf12fd6a97419dbab77cadb5ddcc940"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/sbdchd/squawk.git", branch: "master"
 
