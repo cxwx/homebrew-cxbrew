@@ -1,8 +1,8 @@
 class Tetgen < Formula
   desc "Quality Tetrahedral Mesh Generator and a 3D Delaunay Triangulator"
   homepage "https://wias-berlin.de/software/index.jsp?id=TetGen&lang=1"
-  url "https://github.com/TetGen/TetGen/archive/refs/tags/v1.6.1.tar.gz"
-  sha256 "88398de3e0c16463f27686b73c7fc863df97360784466d22a24e0590886b16ec"
+  url "https://github.com/TetGen/TetGen/archive/refs/tags/v1.6.2.tar.gz"
+  sha256 "fcf193b19fb770b064e8ecf7414fd315b75b21a2c83288b345ee7cfba9b7660d"
   license "AGPL-3.0-only"
 
   depends_on "cmake" => :build
