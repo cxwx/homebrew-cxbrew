@@ -1,8 +1,8 @@
 class BilibiliTui < Formula
   desc "Terminal user interface (TUI) client for Bilibili"
   homepage "https://maredevi.moe/projects/bilibili-tui/"
-  url "https://github.com/MareDevi/bilibili-tui/archive/refs/tags/v1.1.1.tar.gz"
-  sha256 "2a9148c4e515ba3410d508caf0e0f92bd780d0beb874f20e1cef57ddb6ade21c"
+  url "https://github.com/MareDevi/bilibili-tui/archive/refs/tags/v1.1.2.tar.gz"
+  sha256 "fdcaa4cf1a013f2da5eb90e07680320ff278e313ace7bb2d351d4ceaf89b26f1"
   license "MIT"
   head "https://github.com/maredevi/bilibili-tui.git", branch: "main"
 
