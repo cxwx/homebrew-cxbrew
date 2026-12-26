@@ -1,8 +1,8 @@
 class ValeLs < Formula
   desc "Language Server Protocol implementation for the Vale linter"
   homepage "https://github.com/vale-cli/vale-ls"
-  url "https://github.com/vale-cli/vale-ls/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "0645f643ba6d1c5b5d641a100a0d7135661fada60a630f38032812959806f4e5"
+  url "https://github.com/vale-cli/vale-ls/archive/refs/tags/v0.6.2.tar.gz"
+  sha256 "6bbc5fb2628106eaad6fa4930698ac349341333559ef960317c46f2fbec70bc6"
   license "MIT"
   head "https://github.com/vale-cli/vale-ls.git", branch: "main"
 
